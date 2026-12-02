@@ -22,8 +22,8 @@
 CSS-CoBan/
 ├── index.html              # Trang chủ hiển thị thông tin sinh viên và bảng tổng hợp link bài tập
 ├── README.md               # Tài liệu giới thiệu và hướng dẫn của repository
-├── images/                 # Thư mục chứa hình ảnh sử dụng trong các bài thực hành
 └── Lab-04/                 # Các file bài tập từ 4.1 đến 4.13 (gồm cả file html và css của từng bài)
+    ├── images/                 # Thư mục chứa hình ảnh sử dụng trong các bài thực hành
     ├── lab04-ex01.html
     ├── lab04-ex02.html
     ├── ...

@@ -1,54 +1,56 @@
-<h3>Thông tin sinh viên</h3>
-<ul>
-    <li>Họ và tên sinh viên: Nguyễn Huỳnh Anh Thư</li>
-    <li>Mã số sinh viên: 88241020361</li>
-    <li>Lớp học phần: </li>
-    <li>Đường dẫn đến GitHub cá nhân: https://github.com/nhanhthu140/nguyenhuynhanhthu</li>
-</ul>
-
-<h3>Giới thiệu bài thực hành</h3>
-
-<h3>Đường dẫn đến các bài thực hành</h3>
 <!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danh sách bài thực hành CSS</title>
+    <title>Bài thực hành CSS Cơ Bản - Nguyễn Huỳnh Anh Thư</title>
     <style>
         body {
             font-family: "Times New Roman", Times, serif;
-            margin: 30px;
-            display: flex;
-            justify-content: center;
+            margin: 30px auto;
+            max-width: 900px; /* Giới hạn chiều rộng trang để nội dung cân đối */
+            padding: 0 20px;
+            line-height: 1.5;
+            color: #000000;
+            /* Đã bỏ display: flex để các khối xếp dọc từ trên xuống dưới */
         }
 
-        table {
-            width: 850px;
-            border-collapse: collapse;
+        h2 {
+            color: #2b547e;
+            border-bottom: 2px solid #5b9bd5;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+
+        ul {
             font-size: 18px;
         }
 
-        /* Định dạng tiêu đề bảng */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 17px;
+            margin-top: 15px;
+        }
+
+        /* Tiêu đề bảng */
         th {
             background-color: #5b9bd5;
             color: white;
             font-weight: bold;
             text-align: center;
-            padding: 10px 15px;
+            padding: 12px 15px;
             border: 1px solid #5b9bd5;
-            line-height: 1.3;
         }
 
-        /* Định dạng các ô dữ liệu */
+        /* Các ô dữ liệu */
         td {
             border: 1px solid #000000;
             padding: 10px 15px;
             vertical-align: middle;
-            color: #000000;
         }
 
-        /* Hiệu ứng màu xen kẽ từng hàng giống trong ảnh */
+        /* Màu nền xen kẽ từng hàng */
         tbody tr:nth-child(odd) {
             background-color: #deeaf6;
         }
@@ -57,10 +59,11 @@
             background-color: #ffffff;
         }
 
-        /* Cột 1: In đậm và căn trái */
+        /* Cột 1: Tên Exercise */
         td:first-child {
             font-weight: bold;
             width: 22%;
+            text-align: center;
         }
 
         /* Cột 2: Nội dung */
@@ -68,66 +71,118 @@
             width: 53%;
         }
 
-        /* Cột 3: Yêu cầu */
+        /* Cột 3: Liên kết truy cập */
         td:last-child {
             width: 25%;
+            text-align: center;
         }
 
-        /* Định dạng liên kết cho từng Exercise */
-        .exercise-link {
-            color: #000000;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .exercise-link:hover {
+        /* Định dạng link */
+        a {
             color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
             text-decoration: underline;
+            color: #003366;
         }
     </style>
 </head>
 <body>
 
+    <h2>Thông tin sinh viên</h2>
+    <ul>
+        <li>Họ và tên sinh viên: Nguyễn Huỳnh Anh Thư</li>
+        <li>Mã số sinh viên: 88241020361</li>
+        <li>Lớp học phần: </li>
+        <li>Đường dẫn đến GitHub cá nhân: <a href="https://github.com/nhanhthu140/nguyenhuynhanhthu" target="_blank">https://github.com/nhanhthu140/nguyenhuynhanhthu</a></li>
+    </ul>
+
+    <h2>Giới thiệu bài thực hành</h2>
+    <p style="font-size: 18px;">Danh sách đường dẫn đến các bài thực hành CSS từ Exercise 4.1 đến Exercise 4.13:</p>
+
     <table>
         <thead>
             <tr>
-                <th>Nhóm bài thực<br>hành</th>
+                <th>Bài thực hành</th>
                 <th>Nội dung</th>
-                <th>Yêu cầu</th>
+                <th>Liên kết truy cập</th>
             </tr>
         </thead>
         <tbody>
+            <!-- Nhóm 4.1 - 4.3 -->
             <tr>
-                <td>
-                    Exercise 
-                    <a href="exercise4_1.html" class="exercise-link">4.1</a>–<a href="exercise4_2.html" class="exercise-link">4.2</a>–<a href="exercise4_3.html" class="exercise-link">4.3</a>
-                </td>
-                <td>Adding Styles, Embedded Style Sheets, External Style Sheets</td>
-                <td>Có liên kết truy cập</td>
+                <td>Exercise 4.1</td>
+                <td>Adding Styles</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex01.html">Xem bài làm</a></td>
             </tr>
             <tr>
-                <td>
-                    Exercise 
-                    <a href="exercise4_4.html" class="exercise-link">4.4</a>–<a href="exercise4_5.html" class="exercise-link">4.5</a>–<a href="exercise4_6.html" class="exercise-link">4.6</a>–<a href="exercise4_7.html" class="exercise-link">4.7</a>
-                </td>
-                <td>CSS Selectors</td>
-                <td>Có liên kết truy cập</td>
+                <td>Exercise 4.2</td>
+                <td>Embedded Style Sheets</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex02.html">Xem bài làm</a></td>
             </tr>
             <tr>
-                <td>
-                    Exercise 
-                    <a href="exercise4_8.html" class="exercise-link">4.8</a>–<a href="exercise4_9.html" class="exercise-link">4.9</a>–<a href="exercise4_10.html" class="exercise-link">4.10</a>
-                </td>
-                <td>CSS Cascade, Box Model, Background Style</td>
-                <td>Có liên kết truy cập</td>
+                <td>Exercise 4.3</td>
+                <td>External Style Sheets</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex03.html">Xem bài làm</a></td>
+            </tr>
+
+            <!-- Nhóm 4.4 - 4.7 -->
+            <tr>
+                <td>Exercise 4.4</td>
+                <td>CSS Selectors (Phần 1)</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex04.html">Xem bài làm</a></td>
             </tr>
             <tr>
-                <td>
-                    Exercise 
-                    <a href="exercise4_11.html" class="exercise-link">4.11</a>–<a href="exercise4_12.html" class="exercise-link">4.12</a>–<a href="exercise4_13.html" class="exercise-link">4.13</a>
-                </td>
-                <td>CSS Font Sizes, CSS Fonts, CSS Paragraphs</td>
-                <td>Có liên kết truy cập</td>
+                <td>Exercise 4.5</td>
+                <td>CSS Selectors (Phần 2)</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex05.html">Xem bài làm</a></td>
+            </tr>
+            <tr>
+                <td>Exercise 4.6</td>
+                <td>CSS Selectors (Phần 3)</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex06.html">Xem bài làm</a></td>
+            </tr>
+            <tr>
+                <td>Exercise 4.7</td>
+                <td>CSS Selectors (Phần 4)</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex07.html">Xem bài làm</a></td>
+            </tr>
+
+            <!-- Nhóm 4.8 - 4.10 -->
+            <tr>
+                <td>Exercise 4.8</td>
+                <td>CSS Cascade</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex08.html">Xem bài làm</a></td>
+            </tr>
+            <tr>
+                <td>Exercise 4.9</td>
+                <td>Box Model</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex09.html">Xem bài làm</a></td>
+            </tr>
+            <tr>
+                <td>Exercise 4.10</td>
+                <td>Background Style</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex10.html">Xem bài làm</a></td>
+            </tr>
+
+            <!-- Nhóm 4.11 - 4.13 -->
+            <tr>
+                <td>Exercise 4.11</td>
+                <td>CSS Font Sizes</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex11.html">Xem bài làm</a></td>
+            </tr>
+            <tr>
+                <td>Exercise 4.12</td>
+                <td>CSS Fonts</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex12.html">Xem bài làm</a></td>
+            </tr>
+            <tr>
+                <td>Exercise 4.13</td>
+                <td>CSS Paragraphs</td>
+                <td><a href="/CSS-Coban/Lab-04/lab04-ex13.html">Xem bài làm</a></td>
             </tr>
         </tbody>
     </table>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Bài Tập Thực Hành - Nguyễn Huỳnh Anh Thư</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            overflow: hidden;
+        }
+
+        /* Header / Giới thiệu bản thân */
+        .profile-header {
+            background: linear-gradient(135deg, #2b5876 0%, #4e4376 100%);
+            color: #ffffff;
+            padding: 40px 35px;
+        }
+
+        .profile-header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .profile-header .subtitle {
+            font-size: 16px;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 18px 20px;
+            border-radius: 8px;
+            font-size: 15px;
+        }
+
+        .info-item strong {
+            display: inline-block;
+            color: #ffd166;
+            margin-right: 5px;
+        }
+
+        .info-item a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .bio {
+            margin-top: 20px;
+            font-size: 15px;
+            opacity: 0.95;
+        }
+
+        /* Nội dung chính - Danh mục bài tập */
+        .content {
+            padding: 35px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            color: #2b5876;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+
+        .exercise-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 22px;
+            background-color: #fafbfc;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(43, 88, 118, 0.12);
+            border-color: #5b9bd5;
+        }
+
+        .card h3 {
+            font-size: 19px;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14.5px;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            text-align: center;
+            background-color: #2b5876;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14.5px;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #1d3c52;
+        }
+
+        footer {
+            text-align: center;
+            padding: 18px;
+            background-color: #f8fafc;
+            border-top: 1px solid #e2e8f0;
+            font-size: 13.5px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Phần 1: Giới thiệu sơ về bản thân -->
+        <header class="profile-header">
+            <h1>Nguyễn Huỳnh Anh Thư</h1>
+            <p class="subtitle">Sinh viên ngành Thương mại điện tử — Đại học Kinh tế TP.HCM (UEH)</p>
+            
+            <div class="info-grid">
+                <div class="info-item"><strong>MSSV:</strong> 88241020361</div>
+                <div class="info-item"><strong>Quê quán:</strong> TP. Hồ Chí Minh</div>
+                <div class="info-item"><strong>Chứng chỉ:</strong> TOEIC 850, JLPT N4, MOS</div>
+                <div class="info-item"><strong>GitHub:</strong> <a href="https://github.com/nhanhthu140/nguyenhuynhanhthu" target="_blank">nhanhthu140</a></div>
+            </div>
+
+            <p class="bio">
+                Xin chào! Mình là Anh Thư, hiện đang theo học chuyên ngành Thương mại điện tử tại UEH. Mình yêu thích việc xây dựng giao diện web, phân tích nghiệp vụ và vận hành các nền tảng thương mại điện tử. Dưới đây là trang tổng hợp các bài tập thực hành của mình.
+            </p>
+        </header>
+
+        <!-- Phần 2: Danh mục các bài tập -->
+        <main class="content">
+            <h2 class="section-title">Danh mục bài tập thực hành</h2>
+
+            <div class="exercise-list">
+                <!-- Mục 1: Bài tập giới thiệu bản thân -->
+                <div class="card">
+                    <div>
+                        <h3>1. Bài tập Giới thiệu bản thân</h3>
+                        <p>Trang web cá nhân trình bày thông tin chi tiết, kỹ năng, chứng chỉ, sở thích và định hướng nghề nghiệp.</p>
+                    </div>
+                    <a href="gioi-thieu-ban-than/index.html" class="btn">Xem bài tập &rarr;</a>
+                </div>
+
+                <!-- Mục 2: Bài tập Lab 04 -->
+                <div class="card">
+                    <div>
+                        <h3>2. Bài tập Lab 04 (CSS Cơ bản)</h3>
+                        <p>Tổng hợp 13 bài thực hành CSS từ Exercise 4.1 đến 4.13 về Selectors, Box Model, Background, Fonts và Paragraphs.</p>
+                    </div>
+                    <a href="CSS-CoBan/index.html" class="btn">Xem bài tập &rarr;</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            &copy; 2026 Nguyễn Huỳnh Anh Thư. Lưu trữ và triển khai trên GitHub Pages.
+        </footer>
+    </div>
+
+</body>
+</html>

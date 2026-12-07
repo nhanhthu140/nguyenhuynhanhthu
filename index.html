@@ -119,7 +119,35 @@
         .card p {
             font-size: 14.5px;
             color: #64748b;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
+        }
+
+        /* Lưới 4 ô nhỏ bên trong thẻ JavaScript */
+        .sub-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .sub-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 10px 8px;
+            background-color: #2b5876;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 13.5px;
+            font-weight: 600;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .sub-box:hover {
+            background-color: #1d3c52;
+            transform: translateY(-2px);
         }
 
         .btn {
@@ -191,39 +219,17 @@
                 </div>
 
                 <!-- Mục 3: Bài tập JavaScript - Anh Hùng JS -->
-                <div class="card" style="grid-column: 1 / -1;">
+                <div class="card">
                     <div>
                         <h3>3. Bài tập JavaScript - Anh Hùng JS</h3>
-                        <p>Các bài thực hành lập trình JavaScript cơ bản, xử lý sự kiện và tương tác DOM:</p>
-                        
-                        <ul class="sub-list">
-                            <li>
-                                <a href="JS/bai-tap-tren-lop.html">
-                                    <span>Bài tập trên lớp - Anh Hùng</span>
-                                    <span>&rarr;</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="JS/lab08.html">
-                                    <span>Lab 8</span>
-                                    <span>&rarr;</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="JS/lab09.html">
-                                    <span>Lab 9</span>
-                                    <span>&rarr;</span>
-                                </a>
-                            </li>
-                            <li>
-                                <a href="JS/lab10.html">
-                                    <span>Lab 10</span>
-                                    <span>&rarr;</span>
-                                </a>
-                            </li>
-                        </ul>
+                        <p>Các bài thực hành lập trình JavaScript cơ bản:</p>
                     </div>
-                    <a href="JS/index.html" class="btn">Xem thư mục JS &rarr;</a>
+                    <div class="sub-grid">
+                        <a href="JS/bai-tap-anh-hung.html" class="sub-box">Bài tập Anh Hùng</a>
+                        <a href="JS/lab08.html" class="sub-box">Lab 8</a>
+                        <a href="JS/lab09.html" class="sub-box">Lab 9</a>
+                        <a href="JS/lab10.html" class="sub-box">Lab 10</a>
+                    </div>
                 </div>
             </div>
         </main>
